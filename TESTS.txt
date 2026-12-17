@@ -1,0 +1,5 @@
+Repo48 test evidence
+Command: .ci/run-tests.sh
+Result: PASS — 12/12 tests; compileall PASS.
+Coverage: chain verification; tamper, reorder, truncation, head mismatch, sequence gap, previous-hash mismatch; export verification; redaction; unsigned authenticity disclosure.
+Hashes are local integrity checks, not signatures or external anchoring.
